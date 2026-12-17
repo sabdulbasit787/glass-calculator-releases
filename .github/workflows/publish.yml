@@ -1,0 +1,23 @@
+name: Publish release
+on:
+  push:
+    branches: ['upload/**']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read version
+        run: echo "VER=${GITHUB_REF_NAME#upload/}" >> "$GITHUB_ENV"
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ env.VER }}
+          target_commitish: main
+          name: Glass Calculator ${{ env.VER }}
+          body_path: NOTES.md
+          files: '*.apk'
+          make_latest: true
+      - name: Remove upload branch
+        run: git push origin --delete "$GITHUB_REF_NAME"
