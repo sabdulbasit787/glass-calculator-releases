@@ -1,6 +1,6 @@
-# Glass Calculator — downloads
+# Scientific Calculator Pro — downloads
 
-Modern frosted-glass scientific calculator for Android: Casio-style keys, calculus, SOLVE, equation, statistics, matrix and vector modes, unit converter and electrical engineering tools.
+Modern scientific calculator for Android in flat Graphite and Porcelain themes: Casio-style keys, calculus, SOLVE and 18 modes: equations, inequalities, graphs, complex, matrices, statistics, spreadsheet, geometry, finance, date & time, electrical and solar PV tools, and more.
 
 **Download:** open [Releases](../../releases/latest) and tap the `.apk` file. The app checks this page and offers updates by itself.
 
